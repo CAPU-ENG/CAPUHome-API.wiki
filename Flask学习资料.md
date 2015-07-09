@@ -1,0 +1,8 @@
+大家对Flask框架可能不是特别熟悉，我收集了以下资料供大家参考学习：
+- [The Flask Mega-Tutorial by Miguel Grinberg 中文版](http://www.pythondoc.com/flask-mega-tutorial/index.html)
+- [Flask中文文档](http://www.pythondoc.com/flask/index.html)
+- [Flasky--Miguel Grinberg文档的配套代码](https://github.com/miguelgrinberg/flasky)
+
+如果对Python本身不了解的话，可以看下面的文档来学习相关的内容：
+- [Python for Informatics: Exploring Information](http://www.pythonlearn.com/html-270/)
+- [Think Python](http://www.greenteapress.com/thinkpython/thinkpython.html)
