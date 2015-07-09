@@ -4,5 +4,6 @@
 - [Flasky--Miguel Grinberg文档的配套代码](https://github.com/miguelgrinberg/flasky)
 
 如果对Python本身不了解的话，可以看下面的文档来学习相关的内容：
+- [The Python Tutorial] (https://docs.python.org/2/tutorial/)
 - [Python for Informatics: Exploring Information](http://www.pythonlearn.com/html-270/)
 - [Think Python](http://www.greenteapress.com/thinkpython/thinkpython.html)
