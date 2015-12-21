@@ -1,1 +1,1 @@
-# Demand - Circulation 双向流通相关需求
+# Demand - Circulation 双向流通（借还/失物招领等）相关需求
