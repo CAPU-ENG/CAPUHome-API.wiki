@@ -1,5 +1,7 @@
 # Demand 需求列表
 
+需求讨论请移步[#18](/CAPU-ENG/CAPUHome-API/issues/18)
+
 ## 用户周边
 - [[User 用户相关需求|Demand_User]]
 - [[Group 群组相关需求|Demand_Group]]
