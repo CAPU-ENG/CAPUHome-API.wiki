@@ -19,4 +19,4 @@
 个人资料 | `$HOSTNAME/profile/` | `$HOSTNAME/bbs/home/` |
 通知页面 | `$HOSTNAME/notification/` | - | 现有论坛包含在了个人资料页面中
 修改密码 | `$HOSTNAME/password/change/` | - | 现有论坛包含在了个人资料页面中
-忘记密友 | `$HOSTNAME/password/forget/` | - | 
+忘记密码 | `$HOSTNAME/password/forget/` | - | 
